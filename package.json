@@ -1,0 +1,9 @@
+{
+  "name": "novacart-store",
+  "version": "1.0.0",
+  "description": "NovaCart demo store with AI virtual try-on",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2" }
+}
